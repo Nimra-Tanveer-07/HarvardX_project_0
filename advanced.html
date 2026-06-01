@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Advanced Search</title>
+</head>
+
+<body class="overflow-hidden bg-black/90">
+    <div class="flex border border-gray-700 w-full h-28 bg-black">
+        <img src="Assets/advNav.png" class="m-8 object-contain w-auto h-16">
+        <div class="w-full flex justify-end items-center gap-4 text-center mr-8">
+            <a href="index.html" class="text-white rounded-md bg-black/90 p-2 hover:bg-gray-800">Google</a>
+
+            <a href="image.html" class="text-white rounded-md bg-black/90 p-2 hover:bg-gray-800">Image</a>
+        </div>
+    </div>
+    <div class="text-white flex flex-col text-white/80 m-16 gap-6">
+        <h1 class="text-3xl">Advanced Search</h1>
+        <h2 class="text-xl">Find pages with</h2>
+
+        <form action="https://www.google.com/search" method="GET" target="_blank" class="flex flex-col gap-4">
+
+            <div class="flex gap-6 items-center">
+                <p class="w-64">All of these words: </p>
+                <input type="text" name="q"
+                    class="w-[30%] h-12 p-4 focus:outline-none focus:ring-2 focus:ring-blue-300 rounded-md border border-gray-600 bg-transparent ">
+            </div>
+            <div class="flex gap-6 items-center">
+                <p class="w-64">These exact word or phrase: </p>
+                <input type="text" name="q"
+                    class="w-[30%] h-12 p-4 focus:outline-none focus:ring-2 focus:ring-blue-300 rounded-md border border-gray-600 bg-transparent ">
+            </div>
+            <div class="flex gap-6 items-center">
+                <p class="w-64">None of these words: </p>
+                <input type="text" name="q"
+                    class="w-[30%] h-12 p-4 focus:outline-none focus:ring-2 focus:ring-blue-300 rounded-md border border-gray-600 bg-transparent ">
+            </div>
+            <div class="flex gap-6 items-center">
+                <p class="w-64">Site or Domain: </p>
+                <input type="text" name="q"
+                    class="w-[30%] h-12 p-4 focus:outline-none focus:ring-2 focus:ring-blue-300 rounded-md border border-gray-600 bg-transparent ">
+            </div>
+            <div class="flex justify-center mr-10">
+                <button type="submit" class="bg-blue-300 text-black rounded-full w-36 h-12 p-2 hover:bg-blue-200 transition">
+                Advanced Search
+            </button>
+            </div>
+        </form>
+
+    </div>
+
+
+</body>
+
+</html>
